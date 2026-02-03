@@ -1,0 +1,18 @@
+# Trading Bot Dependencies
+
+# Exchange APIs
+ccxt>=4.0.0                # Binance and other crypto exchanges
+alpaca-py>=0.10.0          # Alpaca stock trading
+
+# Async HTTP
+aiohttp>=3.9.0             # Async HTTP client for notifications
+
+# Data analysis (optional but recommended)
+pandas>=2.0.0              # Data manipulation
+numpy>=1.24.0              # Numerical operations
+
+# Technical analysis (optional)
+ta>=0.10.0                 # Technical analysis library
+
+# Utilities
+python-dateutil>=2.8.0     # Date parsing
